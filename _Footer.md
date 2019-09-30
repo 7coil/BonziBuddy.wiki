@@ -1,4 +1,4 @@
-Copyright © 2019 Katielabs  
+Copyright © 2019 7coil  
 Copyright © 1995 - 2000 BONZI.COM Software
 
 Windows, Microsoft Internet Explorer, and Microsoft are registered trademarks of Microsoft Corporation.  
